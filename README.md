@@ -1,5 +1,7 @@
 # LottoLab v0.5.0 — Statistical Research Lab
 
+[![CI](https://github.com/bupznguyen/lottolab/actions/workflows/ci.yml/badge.svg)](https://github.com/bupznguyen/lottolab/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](./LICENSE)
+
 LottoLab is a clean-room, open-source statistical research and auditing desktop application designed to rigorously test lottery randomness, falsify folk heuristics, evaluate expected value, and audit predictive claims against strict mathematical baselines.
 
 ## Productization & Trusted Distribution (v0.5.0)
