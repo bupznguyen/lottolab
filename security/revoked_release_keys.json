@@ -1,0 +1,11 @@
+{
+  "revoked_keys": [
+    {
+      "key_id": "ed25519-cc3dd797",
+      "status": "REVOKED",
+      "reason": "SIGNING_CREDENTIAL_PASSPHRASE_EXPOSURE",
+      "revoked_at_utc": "2026-10-08T14:31:00Z",
+      "first_affected_release": "0.5.1"
+    }
+  ]
+}

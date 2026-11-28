@@ -1,0 +1,36 @@
+{
+  "freeze_timestamp_utc": "2026-10-08T03:33:00Z",
+  "models": [
+    {
+      "model_id": "balanced",
+      "model_version": "balanced-v0.1",
+      "source_file": "lotto_lab/engine.py",
+      "source_sha256": "1c71c2c4b1e8e2c22996fc417bb7ffa279a43967904430f737e038f3c255f98f",
+      "parameters": {
+        "all_time_weight": 0.20,
+        "recent_weight": 0.25,
+        "recent_window": 60,
+        "gap_weight": 0.15,
+        "jitter_weight": 0.40
+      }
+    },
+    {
+      "model_id": "fixed_control",
+      "model_version": "control-v1.0",
+      "source_file": "lotto_lab/engine.py",
+      "source_sha256": "1c71c2c4b1e8e2c22996fc417bb7ffa279a43967904430f737e038f3c255f98f",
+      "parameters": {
+        "pattern": "consecutive_1_to_choose"
+      }
+    },
+    {
+      "model_id": "hash_random_control",
+      "model_version": "control-v1.0",
+      "source_file": "lotto_lab/engine.py",
+      "source_sha256": "1c71c2c4b1e8e2c22996fc417bb7ffa279a43967904430f737e038f3c255f98f",
+      "parameters": {
+        "seed_source": "target_id_draw_count"
+      }
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# LottoLab runtime dependencies
+cryptography==50.0.2

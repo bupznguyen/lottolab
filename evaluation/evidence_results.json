@@ -1,0 +1,1461 @@
+{
+  "evaluation_timestamp_utc": "2026-10-08T03:35:33.463190+00:00",
+  "protocol_hash": "99507a557b7d610a416fbc8773aa3f0ae08a91ae602f5f9177850be8aa121852",
+  "protocol": {
+    "protocol_version": "1.0-evidence-gate",
+    "created_at_utc": "2026-10-08T03:34:00Z",
+    "holdout_design": {
+      "train_ratio": 0.7,
+      "locked_holdout_ratio": 0.3,
+      "minimum_holdout_draws": 50,
+      "target_holdout_draws": 100,
+      "rule": "Holdout draws strictly evaluated out-of-sample once. No parameter tuning or model selection on holdout."
+    },
+    "metrics": {
+      "primary_metric": "mean_match_delta_vs_random",
+      "secondary_metrics": [
+        "median_hits",
+        "2plus_rate",
+        "3plus_rate",
+        "4plus_rate",
+        "max_hits"
+      ]
+    },
+    "statistical_method": "paired bootstrap",
+    "confidence": 0.95,
+    "bootstrap_resamples": 10000,
+    "empirical_random_simulations": 10000,
+    "minimum_test_draws": 50,
+    "decision_rules": {
+      "HISTORICAL_EDGE_CANDIDATE": "CI_low > 0",
+      "NO_DETECTED_EDGE": "CI_low <= 0 and CI_high >= 0",
+      "UNDERPERFORMS_RANDOM": "CI_high < 0",
+      "INSUFFICIENT_SAMPLE": "test_draws < 50"
+    },
+    "benchmark_disclaimer": "THIS BENCHMARK MEASURES NUMBER MATCHES, NOT EXPECTED MONETARY RETURN."
+  },
+  "benchmark_disclaimer": "THIS BENCHMARK MEASURES NUMBER MATCHES, NOT EXPECTED MONETARY RETURN.",
+  "models_tested_count": 3,
+  "multiple_model_risk_warning": "MULTIPLE_MODEL_SELECTION_RISK: With multiple models, positive results must be treated conservatively as candidates only.",
+  "games_evaluated": {
+    "power_655": {
+      "game_name": "Power 6/55",
+      "total_draws": 1407,
+      "history_draws": 984,
+      "holdout_draws": 423,
+      "dataset_sha256": "e00c18e0ed7761635d13e24d085fec7dc5a4a0cfacef45afb3368aeb4726bbb1",
+      "theoretical_baseline": {
+        "probs": {
+          "0": 0.4823722928939355,
+          "1": 0.3946682396404927,
+          "2": 0.10963006656680352,
+          "3": 0.012710732355571424,
+          "4": 0.0006084925063837383,
+          "5": 1.0141541773062305e-05,
+          "6": 3.449504004442961e-08
+        },
+        "mean_matches": 0.6545454545454545,
+        "p_ge_2": 0.12295946746557179,
+        "p_ge_3": 0.013329400898768268,
+        "p_ge_4": 0.000618668543196845,
+        "p_ge_5": 1.0176036813106736e-05
+      },
+      "models": {
+        "balanced": {
+          "model_version": "balanced-v0.1",
+          "holdout_draws": 423,
+          "model_mean": 0.6501,
+          "random_mean": 0.6546,
+          "theoretical_mean": 0.6545,
+          "delta": -0.0045,
+          "median_delta": 0.3333,
+          "ci_95": [
+            -0.0737,
+            0.0637
+          ],
+          "rate_2plus_model": 0.1229,
+          "rate_2plus_theoretical": 0.123,
+          "rate_3plus_model": 0.0095,
+          "rate_3plus_theoretical": 0.0133,
+          "max_hit": 3,
+          "decision": "NO_DETECTED_PREDICTIVE_EDGE",
+          "rolling_stability": {
+            "chunks_evaluated": 17,
+            "chunk_size": 25,
+            "positive_chunks": 9,
+            "negative_chunks": 7,
+            "neutral_chunks": 1,
+            "best_chunk": 0.2242,
+            "worst_chunk": -0.1745,
+            "stability_score": "9/17 positive chunks (52.9%)"
+          },
+          "time_slices": {
+            "early_era_mean_delta": -0.03000141843971631,
+            "middle_era_mean_delta": -0.00875460992907802,
+            "recent_era_mean_delta": 0.025171631205673766
+          },
+          "sample_records": [
+            {
+              "draw_id": "00985",
+              "date": "2024-01-18",
+              "pred": [
+                8,
+                23,
+                32,
+                37,
+                48,
+                52
+              ],
+              "actual": [
+                12,
+                20,
+                33,
+                38,
+                40,
+                52
+              ],
+              "hits": 1,
+              "random_mean": 0.6384
+            },
+            {
+              "draw_id": "00986",
+              "date": "2024-01-20",
+              "pred": [
+                20,
+                41,
+                43,
+                47,
+                48,
+                52
+              ],
+              "actual": [
+                6,
+                25,
+                29,
+                34,
+                49,
+                54
+              ],
+              "hits": 0,
+              "random_mean": 0.6529
+            },
+            {
+              "draw_id": "00987",
+              "date": "2024-01-23",
+              "pred": [
+                32,
+                34,
+                41,
+                46,
+                48,
+                52
+              ],
+              "actual": [
+                13,
+                27,
+                32,
+                48,
+                49,
+                51
+              ],
+              "hits": 2,
+              "random_mean": 0.6528
+            },
+            {
+              "draw_id": "00988",
+              "date": "2024-01-25",
+              "pred": [
+                23,
+                32,
+                34,
+                36,
+                43,
+                52
+              ],
+              "actual": [
+                13,
+                17,
+                35,
+                38,
+                42,
+                48
+              ],
+              "hits": 0,
+              "random_mean": 0.6583
+            },
+            {
+              "draw_id": "00989",
+              "date": "2024-01-27",
+              "pred": [
+                9,
+                20,
+                43,
+                47,
+                48,
+                52
+              ],
+              "actual": [
+                6,
+                12,
+                38,
+                41,
+                46,
+                55
+              ],
+              "hits": 0,
+              "random_mean": 0.6544
+            }
+          ]
+        },
+        "fixed_control": {
+          "model_version": "control-v1.0",
+          "holdout_draws": 423,
+          "model_mean": 0.5792,
+          "random_mean": 0.6546,
+          "theoretical_mean": 0.6545,
+          "delta": -0.0755,
+          "median_delta": -0.6416,
+          "ci_95": [
+            -0.1412,
+            -0.0088
+          ],
+          "rate_2plus_model": 0.0946,
+          "rate_2plus_theoretical": 0.123,
+          "rate_3plus_model": 0.0095,
+          "rate_3plus_theoretical": 0.0133,
+          "max_hit": 3,
+          "decision": "UNDERPERFORMS_RANDOM",
+          "rolling_stability": {
+            "chunks_evaluated": 17,
+            "chunk_size": 25,
+            "positive_chunks": 5,
+            "negative_chunks": 11,
+            "neutral_chunks": 1,
+            "best_chunk": 0.1685,
+            "worst_chunk": -0.2543,
+            "stability_score": "5/17 positive chunks (29.4%)"
+          },
+          "time_slices": {
+            "early_era_mean_delta": -0.07255460992907803,
+            "middle_era_mean_delta": -0.08676879432624117,
+            "recent_era_mean_delta": -0.06702695035460995
+          },
+          "sample_records": [
+            {
+              "draw_id": "00985",
+              "date": "2024-01-18",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "actual": [
+                12,
+                20,
+                33,
+                38,
+                40,
+                52
+              ],
+              "hits": 0,
+              "random_mean": 0.6384
+            },
+            {
+              "draw_id": "00986",
+              "date": "2024-01-20",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "actual": [
+                6,
+                25,
+                29,
+                34,
+                49,
+                54
+              ],
+              "hits": 1,
+              "random_mean": 0.6529
+            },
+            {
+              "draw_id": "00987",
+              "date": "2024-01-23",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "actual": [
+                13,
+                27,
+                32,
+                48,
+                49,
+                51
+              ],
+              "hits": 0,
+              "random_mean": 0.6528
+            },
+            {
+              "draw_id": "00988",
+              "date": "2024-01-25",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "actual": [
+                13,
+                17,
+                35,
+                38,
+                42,
+                48
+              ],
+              "hits": 0,
+              "random_mean": 0.6583
+            },
+            {
+              "draw_id": "00989",
+              "date": "2024-01-27",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "actual": [
+                6,
+                12,
+                38,
+                41,
+                46,
+                55
+              ],
+              "hits": 1,
+              "random_mean": 0.6544
+            }
+          ]
+        },
+        "hash_random_control": {
+          "model_version": "control-v1.0",
+          "holdout_draws": 423,
+          "model_mean": 0.6809,
+          "random_mean": 0.6546,
+          "theoretical_mean": 0.6545,
+          "delta": 0.0262,
+          "median_delta": 0.3363,
+          "ci_95": [
+            -0.0425,
+            0.0952
+          ],
+          "rate_2plus_model": 0.1229,
+          "rate_2plus_theoretical": 0.123,
+          "rate_3plus_model": 0.0165,
+          "rate_3plus_theoretical": 0.0133,
+          "max_hit": 3,
+          "decision": "NO_DETECTED_PREDICTIVE_EDGE",
+          "rolling_stability": {
+            "chunks_evaluated": 17,
+            "chunk_size": 25,
+            "positive_chunks": 7,
+            "negative_chunks": 9,
+            "neutral_chunks": 1,
+            "best_chunk": 0.4657,
+            "worst_chunk": -0.1745,
+            "stability_score": "7/17 positive chunks (41.2%)"
+          },
+          "time_slices": {
+            "early_era_mean_delta": 0.055104964539007095,
+            "middle_era_mean_delta": 0.012521985815602843,
+            "recent_era_mean_delta": 0.010987234042553185
+          },
+          "sample_records": [
+            {
+              "draw_id": "00985",
+              "date": "2024-01-18",
+              "pred": [
+                2,
+                10,
+                12,
+                13,
+                47,
+                55
+              ],
+              "actual": [
+                12,
+                20,
+                33,
+                38,
+                40,
+                52
+              ],
+              "hits": 1,
+              "random_mean": 0.6384
+            },
+            {
+              "draw_id": "00986",
+              "date": "2024-01-20",
+              "pred": [
+                9,
+                12,
+                22,
+                36,
+                37,
+                38
+              ],
+              "actual": [
+                6,
+                25,
+                29,
+                34,
+                49,
+                54
+              ],
+              "hits": 0,
+              "random_mean": 0.6529
+            },
+            {
+              "draw_id": "00987",
+              "date": "2024-01-23",
+              "pred": [
+                4,
+                6,
+                8,
+                13,
+                42,
+                53
+              ],
+              "actual": [
+                13,
+                27,
+                32,
+                48,
+                49,
+                51
+              ],
+              "hits": 1,
+              "random_mean": 0.6528
+            },
+            {
+              "draw_id": "00988",
+              "date": "2024-01-25",
+              "pred": [
+                19,
+                23,
+                36,
+                39,
+                46,
+                54
+              ],
+              "actual": [
+                13,
+                17,
+                35,
+                38,
+                42,
+                48
+              ],
+              "hits": 0,
+              "random_mean": 0.6583
+            },
+            {
+              "draw_id": "00989",
+              "date": "2024-01-27",
+              "pred": [
+                1,
+                25,
+                37,
+                39,
+                43,
+                50
+              ],
+              "actual": [
+                6,
+                12,
+                38,
+                41,
+                46,
+                55
+              ],
+              "hits": 0,
+              "random_mean": 0.6544
+            }
+          ]
+        }
+      },
+      "shuffle_test": {
+        "evaluated_samples": 50,
+        "shuffled_mean_delta": -0.0145,
+        "verdict": "SHUFFLE_CONTROL_OK (No anomalous edge on scrambled data)"
+      }
+    },
+    "power_645": {
+      "game_name": "Mega 6/45",
+      "total_draws": 1375,
+      "history_draws": 962,
+      "holdout_draws": 413,
+      "dataset_sha256": "93d859b1ab0cf2c8652d799d5ac6d13b0693e8f0c29683ac476786a2fd2e82d7",
+      "theoretical_baseline": {
+        "probs": {
+          "0": 0.40056463672459136,
+          "1": 0.4241272624142732,
+          "2": 0.15147402229081186,
+          "3": 0.02244059589493509,
+          "4": 0.0013646308314487555,
+          "5": 2.872907013576327e-05,
+          "6": 1.2277380399898834e-07
+        },
+        "mean_matches": 0.8,
+        "p_ge_2": 0.17530810086113546,
+        "p_ge_3": 0.023834078570323606,
+        "p_ge_4": 0.0013934826753885176,
+        "p_ge_5": 2.885184393976226e-05
+      },
+      "models": {
+        "balanced": {
+          "model_version": "balanced-v0.1",
+          "holdout_draws": 413,
+          "model_mean": 0.7845,
+          "random_mean": 0.8,
+          "theoretical_mean": 0.8,
+          "delta": -0.0155,
+          "median_delta": 0.1943,
+          "ci_95": [
+            -0.0838,
+            0.0554
+          ],
+          "rate_2plus_model": 0.1453,
+          "rate_2plus_theoretical": 0.1753,
+          "rate_3plus_model": 0.0194,
+          "rate_3plus_theoretical": 0.0238,
+          "max_hit": 3,
+          "decision": "NO_DETECTED_PREDICTIVE_EDGE",
+          "rolling_stability": {
+            "chunks_evaluated": 17,
+            "chunk_size": 25,
+            "positive_chunks": 7,
+            "negative_chunks": 8,
+            "neutral_chunks": 2,
+            "best_chunk": 0.202,
+            "worst_chunk": -0.3235,
+            "stability_score": "7/17 positive chunks (41.2%)"
+          },
+          "time_slices": {
+            "early_era_mean_delta": -0.041037226277372295,
+            "middle_era_mean_delta": 0.03983138686131386,
+            "recent_era_mean_delta": -0.04486474820143884
+          },
+          "sample_records": [
+            {
+              "draw_id": "01160",
+              "date": "2024-02-16",
+              "pred": [
+                4,
+                10,
+                16,
+                19,
+                20,
+                22
+              ],
+              "actual": [
+                6,
+                10,
+                16,
+                20,
+                40,
+                42
+              ],
+              "hits": 3,
+              "random_mean": 0.8093
+            },
+            {
+              "draw_id": "01161",
+              "date": "2024-02-18",
+              "pred": [
+                13,
+                16,
+                19,
+                20,
+                27,
+                37
+              ],
+              "actual": [
+                5,
+                19,
+                20,
+                21,
+                24,
+                40
+              ],
+              "hits": 2,
+              "random_mean": 0.8029
+            },
+            {
+              "draw_id": "01162",
+              "date": "2024-02-21",
+              "pred": [
+                4,
+                5,
+                7,
+                10,
+                16,
+                20
+              ],
+              "actual": [
+                2,
+                8,
+                14,
+                19,
+                24,
+                42
+              ],
+              "hits": 0,
+              "random_mean": 0.7919
+            },
+            {
+              "draw_id": "01163",
+              "date": "2024-02-23",
+              "pred": [
+                10,
+                16,
+                18,
+                19,
+                20,
+                22
+              ],
+              "actual": [
+                4,
+                17,
+                19,
+                27,
+                28,
+                36
+              ],
+              "hits": 1,
+              "random_mean": 0.8071
+            },
+            {
+              "draw_id": "01164",
+              "date": "2024-02-25",
+              "pred": [
+                15,
+                16,
+                19,
+                20,
+                22,
+                37
+              ],
+              "actual": [
+                5,
+                7,
+                10,
+                12,
+                15,
+                26
+              ],
+              "hits": 1,
+              "random_mean": 0.7997
+            }
+          ]
+        },
+        "fixed_control": {
+          "model_version": "control-v1.0",
+          "holdout_draws": 413,
+          "model_mean": 0.7458,
+          "random_mean": 0.8,
+          "theoretical_mean": 0.8,
+          "delta": -0.0542,
+          "median_delta": 0.1933,
+          "ci_95": [
+            -0.1248,
+            0.0164
+          ],
+          "rate_2plus_model": 0.1429,
+          "rate_2plus_theoretical": 0.1753,
+          "rate_3plus_model": 0.0194,
+          "rate_3plus_theoretical": 0.0238,
+          "max_hit": 3,
+          "decision": "NO_DETECTED_PREDICTIVE_EDGE",
+          "rolling_stability": {
+            "chunks_evaluated": 17,
+            "chunk_size": 25,
+            "positive_chunks": 6,
+            "negative_chunks": 8,
+            "neutral_chunks": 3,
+            "best_chunk": 0.2011,
+            "worst_chunk": -0.5181,
+            "stability_score": "6/17 positive chunks (35.3%)"
+          },
+          "time_slices": {
+            "early_era_mean_delta": -0.05563576642335768,
+            "middle_era_mean_delta": -0.07695693430656933,
+            "recent_era_mean_delta": -0.030476258992805733
+          },
+          "sample_records": [
+            {
+              "draw_id": "01160",
+              "date": "2024-02-16",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "actual": [
+                6,
+                10,
+                16,
+                20,
+                40,
+                42
+              ],
+              "hits": 1,
+              "random_mean": 0.8093
+            },
+            {
+              "draw_id": "01161",
+              "date": "2024-02-18",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "actual": [
+                5,
+                19,
+                20,
+                21,
+                24,
+                40
+              ],
+              "hits": 1,
+              "random_mean": 0.8029
+            },
+            {
+              "draw_id": "01162",
+              "date": "2024-02-21",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "actual": [
+                2,
+                8,
+                14,
+                19,
+                24,
+                42
+              ],
+              "hits": 1,
+              "random_mean": 0.7919
+            },
+            {
+              "draw_id": "01163",
+              "date": "2024-02-23",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "actual": [
+                4,
+                17,
+                19,
+                27,
+                28,
+                36
+              ],
+              "hits": 1,
+              "random_mean": 0.8071
+            },
+            {
+              "draw_id": "01164",
+              "date": "2024-02-25",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5,
+                6
+              ],
+              "actual": [
+                5,
+                7,
+                10,
+                12,
+                15,
+                26
+              ],
+              "hits": 1,
+              "random_mean": 0.7997
+            }
+          ]
+        },
+        "hash_random_control": {
+          "model_version": "control-v1.0",
+          "holdout_draws": 413,
+          "model_mean": 0.7506,
+          "random_mean": 0.8,
+          "theoretical_mean": 0.8,
+          "delta": -0.0494,
+          "median_delta": 0.1914,
+          "ci_95": [
+            -0.1243,
+            0.026
+          ],
+          "rate_2plus_model": 0.1743,
+          "rate_2plus_theoretical": 0.1753,
+          "rate_3plus_model": 0.0218,
+          "rate_3plus_theoretical": 0.0238,
+          "max_hit": 3,
+          "decision": "NO_DETECTED_PREDICTIVE_EDGE",
+          "rolling_stability": {
+            "chunks_evaluated": 17,
+            "chunk_size": 25,
+            "positive_chunks": 8,
+            "negative_chunks": 8,
+            "neutral_chunks": 1,
+            "best_chunk": 0.2804,
+            "worst_chunk": -0.3975,
+            "stability_score": "8/17 positive chunks (47.1%)"
+          },
+          "time_slices": {
+            "early_era_mean_delta": -0.14322700729927013,
+            "middle_era_mean_delta": 0.017933576642335764,
+            "recent_era_mean_delta": -0.023282014388489234
+          },
+          "sample_records": [
+            {
+              "draw_id": "01160",
+              "date": "2024-02-16",
+              "pred": [
+                2,
+                4,
+                12,
+                18,
+                33,
+                44
+              ],
+              "actual": [
+                6,
+                10,
+                16,
+                20,
+                40,
+                42
+              ],
+              "hits": 0,
+              "random_mean": 0.8093
+            },
+            {
+              "draw_id": "01161",
+              "date": "2024-02-18",
+              "pred": [
+                1,
+                11,
+                15,
+                21,
+                36,
+                39
+              ],
+              "actual": [
+                5,
+                19,
+                20,
+                21,
+                24,
+                40
+              ],
+              "hits": 1,
+              "random_mean": 0.8029
+            },
+            {
+              "draw_id": "01162",
+              "date": "2024-02-21",
+              "pred": [
+                2,
+                10,
+                28,
+                30,
+                31,
+                44
+              ],
+              "actual": [
+                2,
+                8,
+                14,
+                19,
+                24,
+                42
+              ],
+              "hits": 1,
+              "random_mean": 0.7919
+            },
+            {
+              "draw_id": "01163",
+              "date": "2024-02-23",
+              "pred": [
+                21,
+                33,
+                37,
+                40,
+                42,
+                44
+              ],
+              "actual": [
+                4,
+                17,
+                19,
+                27,
+                28,
+                36
+              ],
+              "hits": 0,
+              "random_mean": 0.8071
+            },
+            {
+              "draw_id": "01164",
+              "date": "2024-02-25",
+              "pred": [
+                1,
+                10,
+                15,
+                30,
+                37,
+                42
+              ],
+              "actual": [
+                5,
+                7,
+                10,
+                12,
+                15,
+                26
+              ],
+              "hits": 2,
+              "random_mean": 0.7997
+            }
+          ]
+        }
+      },
+      "shuffle_test": {
+        "evaluated_samples": 50,
+        "shuffled_mean_delta": 0.06,
+        "verdict": "SHUFFLE_CONTROL_OK (No anomalous edge on scrambled data)"
+      }
+    },
+    "power_535": {
+      "game_name": "Lotto 5/35",
+      "total_draws": 858,
+      "history_draws": 600,
+      "holdout_draws": 258,
+      "dataset_sha256": "9a0a662a3fd0358ba282c88eb390b855d549f185d142eef6e6148485df6ef298",
+      "theoretical_baseline": {
+        "probs": {
+          "0": 0.4389770570984992,
+          "1": 0.42209332413317235,
+          "2": 0.12506468863205106,
+          "3": 0.013399788067719756,
+          "4": 0.00046206165750757784,
+          "5": 3.0804110500505186e-06
+        },
+        "mean_matches": 0.7142857142857143,
+        "p_ge_2": 0.13892961876832843,
+        "p_ge_3": 0.013864930136277384,
+        "p_ge_4": 0.00046514206855762836,
+        "p_ge_5": 3.0804110500505186e-06
+      },
+      "models": {
+        "balanced": {
+          "model_version": "balanced-v0.1",
+          "holdout_draws": 258,
+          "model_mean": 0.7209,
+          "random_mean": 0.7142,
+          "theoretical_mean": 0.7143,
+          "delta": 0.0068,
+          "median_delta": 0.2784,
+          "ci_95": [
+            -0.0823,
+            0.0996
+          ],
+          "rate_2plus_model": 0.1512,
+          "rate_2plus_theoretical": 0.1389,
+          "rate_3plus_model": 0.0155,
+          "rate_3plus_theoretical": 0.0139,
+          "max_hit": 3,
+          "decision": "NO_DETECTED_PREDICTIVE_EDGE",
+          "rolling_stability": {
+            "chunks_evaluated": 11,
+            "chunk_size": 25,
+            "positive_chunks": 4,
+            "negative_chunks": 4,
+            "neutral_chunks": 3,
+            "best_chunk": 0.5428,
+            "worst_chunk": -0.1558,
+            "stability_score": "4/11 positive chunks (36.4%)"
+          },
+          "time_slices": {
+            "early_era_mean_delta": -0.05172441860465115,
+            "middle_era_mean_delta": 0.029608139534883716,
+            "recent_era_mean_delta": 0.042412790697674424
+          },
+          "sample_records": [
+            {
+              "draw_id": "00672",
+              "date": "2026-05-30",
+              "pred": [
+                15,
+                20,
+                24,
+                27,
+                34
+              ],
+              "actual": [
+                4,
+                6,
+                9,
+                17,
+                35
+              ],
+              "hits": 0,
+              "random_mean": 0.7158
+            },
+            {
+              "draw_id": "00673",
+              "date": "2026-05-31",
+              "pred": [
+                1,
+                10,
+                20,
+                26,
+                34
+              ],
+              "actual": [
+                9,
+                13,
+                22,
+                27,
+                31
+              ],
+              "hits": 0,
+              "random_mean": 0.7182
+            },
+            {
+              "draw_id": "00674",
+              "date": "2026-05-31",
+              "pred": [
+                10,
+                20,
+                27,
+                29,
+                34
+              ],
+              "actual": [
+                2,
+                12,
+                22,
+                23,
+                34
+              ],
+              "hits": 1,
+              "random_mean": 0.7085
+            },
+            {
+              "draw_id": "00675",
+              "date": "2026-06-01",
+              "pred": [
+                1,
+                10,
+                20,
+                29,
+                34
+              ],
+              "actual": [
+                2,
+                4,
+                5,
+                6,
+                23
+              ],
+              "hits": 0,
+              "random_mean": 0.7147
+            },
+            {
+              "draw_id": "00676",
+              "date": "2026-06-01",
+              "pred": [
+                1,
+                15,
+                20,
+                29,
+                34
+              ],
+              "actual": [
+                11,
+                15,
+                24,
+                27,
+                28
+              ],
+              "hits": 1,
+              "random_mean": 0.718
+            }
+          ]
+        },
+        "fixed_control": {
+          "model_version": "control-v1.0",
+          "holdout_draws": 258,
+          "model_mean": 0.6124,
+          "random_mean": 0.7142,
+          "theoretical_mean": 0.7143,
+          "delta": -0.1018,
+          "median_delta": 0.2722,
+          "ci_95": [
+            -0.1827,
+            -0.0166
+          ],
+          "rate_2plus_model": 0.0891,
+          "rate_2plus_theoretical": 0.1389,
+          "rate_3plus_model": 0.0078,
+          "rate_3plus_theoretical": 0.0139,
+          "max_hit": 3,
+          "decision": "UNDERPERFORMS_RANDOM",
+          "rolling_stability": {
+            "chunks_evaluated": 11,
+            "chunk_size": 25,
+            "positive_chunks": 1,
+            "negative_chunks": 9,
+            "neutral_chunks": 1,
+            "best_chunk": 0.1246,
+            "worst_chunk": -0.2746,
+            "stability_score": "1/11 positive chunks (9.1%)"
+          },
+          "time_slices": {
+            "early_era_mean_delta": -0.1214918604651163,
+            "middle_era_mean_delta": -0.028531395348837203,
+            "recent_era_mean_delta": -0.15526162790697678
+          },
+          "sample_records": [
+            {
+              "draw_id": "00672",
+              "date": "2026-05-30",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "actual": [
+                4,
+                6,
+                9,
+                17,
+                35
+              ],
+              "hits": 1,
+              "random_mean": 0.7158
+            },
+            {
+              "draw_id": "00673",
+              "date": "2026-05-31",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "actual": [
+                9,
+                13,
+                22,
+                27,
+                31
+              ],
+              "hits": 0,
+              "random_mean": 0.7182
+            },
+            {
+              "draw_id": "00674",
+              "date": "2026-05-31",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "actual": [
+                2,
+                12,
+                22,
+                23,
+                34
+              ],
+              "hits": 1,
+              "random_mean": 0.7085
+            },
+            {
+              "draw_id": "00675",
+              "date": "2026-06-01",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "actual": [
+                2,
+                4,
+                5,
+                6,
+                23
+              ],
+              "hits": 3,
+              "random_mean": 0.7147
+            },
+            {
+              "draw_id": "00676",
+              "date": "2026-06-01",
+              "pred": [
+                1,
+                2,
+                3,
+                4,
+                5
+              ],
+              "actual": [
+                11,
+                15,
+                24,
+                27,
+                28
+              ],
+              "hits": 0,
+              "random_mean": 0.718
+            }
+          ]
+        },
+        "hash_random_control": {
+          "model_version": "control-v1.0",
+          "holdout_draws": 258,
+          "model_mean": 0.6318,
+          "random_mean": 0.7142,
+          "theoretical_mean": 0.7143,
+          "delta": -0.0824,
+          "median_delta": -0.7006,
+          "ci_95": [
+            -0.1719,
+            0.011
+          ],
+          "rate_2plus_model": 0.1357,
+          "rate_2plus_theoretical": 0.1389,
+          "rate_3plus_model": 0.0155,
+          "rate_3plus_theoretical": 0.0139,
+          "max_hit": 3,
+          "decision": "NO_DETECTED_PREDICTIVE_EDGE",
+          "rolling_stability": {
+            "chunks_evaluated": 11,
+            "chunk_size": 25,
+            "positive_chunks": 2,
+            "negative_chunks": 9,
+            "neutral_chunks": 0,
+            "best_chunk": 0.2042,
+            "worst_chunk": -0.3546,
+            "stability_score": "2/11 positive chunks (18.2%)"
+          },
+          "time_slices": {
+            "early_era_mean_delta": -0.08660813953488372,
+            "middle_era_mean_delta": -0.05178720930232557,
+            "recent_era_mean_delta": -0.10874999999999999
+          },
+          "sample_records": [
+            {
+              "draw_id": "00672",
+              "date": "2026-05-30",
+              "pred": [
+                8,
+                9,
+                21,
+                33,
+                35
+              ],
+              "actual": [
+                4,
+                6,
+                9,
+                17,
+                35
+              ],
+              "hits": 2,
+              "random_mean": 0.7158
+            },
+            {
+              "draw_id": "00673",
+              "date": "2026-05-31",
+              "pred": [
+                11,
+                15,
+                19,
+                28,
+                32
+              ],
+              "actual": [
+                9,
+                13,
+                22,
+                27,
+                31
+              ],
+              "hits": 0,
+              "random_mean": 0.7182
+            },
+            {
+              "draw_id": "00674",
+              "date": "2026-05-31",
+              "pred": [
+                4,
+                7,
+                13,
+                27,
+                29
+              ],
+              "actual": [
+                2,
+                12,
+                22,
+                23,
+                34
+              ],
+              "hits": 0,
+              "random_mean": 0.7085
+            },
+            {
+              "draw_id": "00675",
+              "date": "2026-06-01",
+              "pred": [
+                2,
+                3,
+                8,
+                12,
+                31
+              ],
+              "actual": [
+                2,
+                4,
+                5,
+                6,
+                23
+              ],
+              "hits": 1,
+              "random_mean": 0.7147
+            },
+            {
+              "draw_id": "00676",
+              "date": "2026-06-01",
+              "pred": [
+                7,
+                8,
+                17,
+                19,
+                30
+              ],
+              "actual": [
+                11,
+                15,
+                24,
+                27,
+                28
+              ],
+              "hits": 0,
+              "random_mean": 0.718
+            }
+          ]
+        }
+      },
+      "shuffle_test": {
+        "evaluated_samples": 50,
+        "shuffled_mean_delta": -0.0343,
+        "verdict": "SHUFFLE_CONTROL_OK (No anomalous edge on scrambled data)"
+      }
+    }
+  },
+  "coverage_audit": {
+    "power_655": {
+      "game_name": "Power 6/55",
+      "optimized_coverage": {
+        "unique_numbers_covered": 54,
+        "max_pairwise_overlap": 1,
+        "mean_pairwise_overlap": 0.13333333333333333,
+        "mean_jaccard_similarity": 0.012121212121212123,
+        "minimum_jaccard_distance": 0.9090909090909091
+      },
+      "random_portfolio": {
+        "unique_numbers_covered": 37,
+        "mean_pairwise_overlap": 0.6666666666666666,
+        "max_pairwise_overlap": 2,
+        "mean_jaccard_similarity": 0.06222222222222221,
+        "minimum_jaccard_distance": 0.8
+      },
+      "verdict": "COVERAGE_DIVERSIFICATION_IMPROVED",
+      "disclaimer": "Coverage optimization improves ticket diversification; it does NOT increase winning probability of an individual ticket."
+    },
+    "power_645": {
+      "game_name": "Mega 6/45",
+      "optimized_coverage": {
+        "unique_numbers_covered": 45,
+        "max_pairwise_overlap": 1,
+        "mean_pairwise_overlap": 0.3333333333333333,
+        "mean_jaccard_similarity": 0.0303030303030303,
+        "minimum_jaccard_distance": 0.9090909090909091
+      },
+      "random_portfolio": {
+        "unique_numbers_covered": 35,
+        "mean_pairwise_overlap": 0.7777777777777778,
+        "max_pairwise_overlap": 2,
+        "mean_jaccard_similarity": 0.07313131313131312,
+        "minimum_jaccard_distance": 0.8
+      },
+      "verdict": "COVERAGE_DIVERSIFICATION_IMPROVED",
+      "disclaimer": "Coverage optimization improves ticket diversification; it does NOT increase winning probability of an individual ticket."
+    }
+  },
+  "performance": {
+    "total_runtime_seconds": 50.76,
+    "total_targets_evaluated": 3282,
+    "simulations_per_target": 10000,
+    "bootstrap_resamples": 10000
+  }
+}

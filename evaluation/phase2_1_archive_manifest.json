@@ -1,0 +1,27 @@
+{
+    "phase":  "2.1",
+    "archive_created_utc":  "2026-10-08T03:42:48Z",
+    "description":  "Frozen evidence artifacts from Phase 2.1 Evidence Gate",
+    "files":  {
+                  "model_freeze.json":  {
+                                            "path":  "evaluation/model_freeze.json",
+                                            "sha256":  "858b7bc2f4bc7e94a0de31155ee728149ec9cfcfbcbc37902c99c3248d0cbcbe",
+                                            "bytes":  1071
+                                        },
+                  "evidence_results.json":  {
+                                                "path":  "evaluation/evidence_results.json",
+                                                "sha256":  "dd3020f8e38d5cc6510293e2f85ee448137d2bebf9445c55361536d2222bfe91",
+                                                "bytes":  39333
+                                            },
+                  "evaluation_protocol.json":  {
+                                                   "path":  "evaluation/evaluation_protocol.json",
+                                                   "sha256":  "99507a557b7d610a416fbc8773aa3f0ae08a91ae602f5f9177850be8aa121852",
+                                                   "bytes":  1047
+                                               },
+                  "EVIDENCE_REPORT.md":  {
+                                             "path":  "evaluation/EVIDENCE_REPORT.md",
+                                             "sha256":  "3947e3c977ddcce832455e6ff923c88a4ab55f38c429d439ba6de26907869acc",
+                                             "bytes":  6218
+                                         }
+              }
+}

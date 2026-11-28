@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+build/
+dist/
+release/
+release_acceptance/
+backups/
+logs/
+*.db
+*.db.*
+*.sqlite*
+*.exe
+*.zip
+*.log

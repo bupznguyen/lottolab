@@ -1,0 +1,39 @@
+========================================
+LottoLab v0.2.0 — Dataset Audit Report
+========================================
+
+Game: Power 6/55 (power_655)
+  Draw Count: 1407
+  Earliest: #00001 on 2017-08-01
+  Latest:   #01407 on 2026-10-06
+  Duplicates: 0
+  Missing Sequence Numbers: 0
+  Invalid Draws: 0
+  Conflicts: 0
+  Single Source: 1407
+  Multi Source Independent: 0
+  Unknown Provenance / Same Family: 0
+
+Game: Mega 6/45 (power_645)
+  Draw Count: 1375
+  Earliest: #00198 on 2017-10-25
+  Latest:   #01572 on 2026-10-07
+  Duplicates: 0
+  Missing Sequence Numbers: 0
+  Invalid Draws: 0
+  Conflicts: 0
+  Single Source: 1375
+  Multi Source Independent: 0
+  Unknown Provenance / Same Family: 0
+
+Game: Lotto 5/35 (power_535)
+  Draw Count: 858
+  Earliest: #00001 on 2025-06-29
+  Latest:   #00932 on 2026-10-07
+  Duplicates: 0
+  Missing Sequence Numbers: 74
+  Invalid Draws: 0
+  Conflicts: 0
+  Single Source: 858
+  Multi Source Independent: 0
+  Unknown Provenance / Same Family: 0

@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "protocol_id": "forward-v1",
+  "enabled": true,
+  "description": "Pre-registered Forward Validation plan using frozen research models.",
+  "games": {
+    "power_645": [
+      {
+        "model_id": "frequency_shrinkage_v1",
+        "model_version": "1.0",
+        "parameter_set_id": "default",
+        "parameters": {
+          "shrinkage_factor": 0.5
+        },
+        "enabled": true
+      },
+      {
+        "model_id": "recency_weighted_v1",
+        "model_version": "1.0",
+        "parameter_set_id": "default",
+        "parameters": {
+          "half_life": 30.0
+        },
+        "enabled": true
+      }
+    ],
+    "power_655": [
+      {
+        "model_id": "frequency_shrinkage_v1",
+        "model_version": "1.0",
+        "parameter_set_id": "default",
+        "parameters": {
+          "shrinkage_factor": 0.5
+        },
+        "enabled": true
+      },
+      {
+        "model_id": "recency_weighted_v1",
+        "model_version": "1.0",
+        "parameter_set_id": "default",
+        "parameters": {
+          "half_life": 30.0
+        },
+        "enabled": true
+      }
+    ],
+    "power_535": [
+      {
+        "model_id": "frequency_shrinkage_v1",
+        "model_version": "1.0",
+        "parameter_set_id": "default",
+        "parameters": {
+          "shrinkage_factor": 0.5
+        },
+        "enabled": true
+      },
+      {
+        "model_id": "recency_weighted_v1",
+        "model_version": "1.0",
+        "parameter_set_id": "default",
+        "parameters": {
+          "half_life": 30.0
+        },
+        "enabled": true
+      }
+    ]
+  }
+}

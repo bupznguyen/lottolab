@@ -1,0 +1,3 @@
+APP_VERSION = "0.5.2"
+BUILD_CHANNEL = "stable"
+PLATFORM = "win-x64"

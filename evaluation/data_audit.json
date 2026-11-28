@@ -1,0 +1,129 @@
+{
+  "power_655": {
+    "game_name": "Power 6/55",
+    "draw_count": 1407,
+    "earliest_draw": {
+      "id": "00001",
+      "date": "2017-08-01",
+      "numbers": [
+        5,
+        10,
+        14,
+        23,
+        24,
+        38
+      ]
+    },
+    "latest_draw": {
+      "id": "01407",
+      "date": "2026-10-06",
+      "numbers": [
+        6,
+        7,
+        18,
+        20,
+        24,
+        27
+      ]
+    },
+    "duplicate_draws": 0,
+    "missing_sequence_count": 0,
+    "missing_sequence_sample": [],
+    "invalid_draws": 0,
+    "conflicts_count": 0,
+    "single_source": 1407,
+    "multi_source_independent": 0,
+    "unknown_provenance": 0
+  },
+  "power_645": {
+    "game_name": "Mega 6/45",
+    "draw_count": 1375,
+    "earliest_draw": {
+      "id": "00198",
+      "date": "2017-10-25",
+      "numbers": [
+        12,
+        17,
+        23,
+        25,
+        34,
+        38
+      ]
+    },
+    "latest_draw": {
+      "id": "01572",
+      "date": "2026-10-07",
+      "numbers": [
+        10,
+        14,
+        36,
+        37,
+        41,
+        43
+      ]
+    },
+    "duplicate_draws": 0,
+    "missing_sequence_count": 0,
+    "missing_sequence_sample": [],
+    "invalid_draws": 0,
+    "conflicts_count": 0,
+    "single_source": 1375,
+    "multi_source_independent": 0,
+    "unknown_provenance": 0
+  },
+  "power_535": {
+    "game_name": "Lotto 5/35",
+    "draw_count": 858,
+    "earliest_draw": {
+      "id": "00001",
+      "date": "2025-06-29",
+      "numbers": [
+        7,
+        9,
+        10,
+        16,
+        19
+      ]
+    },
+    "latest_draw": {
+      "id": "00932",
+      "date": "2026-10-07",
+      "numbers": [
+        4,
+        7,
+        10,
+        14,
+        17
+      ]
+    },
+    "duplicate_draws": 0,
+    "missing_sequence_count": 74,
+    "missing_sequence_sample": [
+      159,
+      160,
+      161,
+      162,
+      163,
+      164,
+      165,
+      166,
+      167,
+      168,
+      169,
+      170,
+      171,
+      172,
+      173,
+      174,
+      175,
+      176,
+      177,
+      178
+    ],
+    "invalid_draws": 0,
+    "conflicts_count": 0,
+    "single_source": 858,
+    "multi_source_independent": 0,
+    "unknown_provenance": 0
+  }
+}

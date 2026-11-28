@@ -1,0 +1,372 @@
+{
+  "generated_at_vn": "2026-11-26T23:05:23.558239+07:00",
+  "generated_at_utc": "2026-11-26T16:05:23.558239+00:00",
+  "protocol_id": "forward-v1",
+  "forward_plan_sha256": "343ce426abc429a30cf2546a1356b8d0d029caabdbf89aa905b7e570a58a2454",
+  "audit_passed": true,
+  "benchmark_disclaimer": "THIS REVIEW MEASURES FORWARD OUT-OF-SAMPLE NUMBER MATCHES ONLY; NOT EXPECTED MONETARY RETURN.",
+  "games": {
+    "power_535": {
+      "game_name": "Lotto 5/35",
+      "theoretical": {
+        "mean_hits": 0.714286,
+        "std_hits": 0.734994,
+        "p_ge_2": 0.13893,
+        "p_ge_3": 0.013865
+      },
+      "models": {
+        "frequency_shrinkage_v1:1.0": {
+          "evaluated_draws": 94,
+          "pending_draws": 0,
+          "unique_datasets": 47,
+          "unique_predictions": 10,
+          "date_range": [
+            "2026-10-10T13:00",
+            "2026-11-26T21:00"
+          ],
+          "mean_hits": 0.766,
+          "delta_vs_random": 0.0517,
+          "bootstrap_95_ci": [
+            -0.0973,
+            0.2006
+          ],
+          "z_score": 0.682,
+          "mc_p_upper": 0.265,
+          "mc_p_two_sided": 0.5258,
+          "hit_distribution": {
+            "0": 37,
+            "1": 44,
+            "2": 11,
+            "3": 2
+          },
+          "rate_2plus": 0.1383,
+          "rate_3plus": 0.0213,
+          "max_hit": 3,
+          "best_draws": [
+            "2026-10-27T21:00",
+            "2026-11-16T13:00"
+          ],
+          "rolling_25_chunks": [
+            {
+              "chunk_index": 1,
+              "n": 25,
+              "from": "2026-10-10T13:00",
+              "to": "2026-10-23T13:00",
+              "mean_hits": 0.68,
+              "delta": -0.0343,
+              "max_hit": 2
+            },
+            {
+              "chunk_index": 2,
+              "n": 25,
+              "from": "2026-10-23T21:00",
+              "to": "2026-11-04T21:00",
+              "mean_hits": 0.8,
+              "delta": 0.0857,
+              "max_hit": 3
+            },
+            {
+              "chunk_index": 3,
+              "n": 25,
+              "from": "2026-11-05T13:00",
+              "to": "2026-11-17T13:00",
+              "mean_hits": 0.88,
+              "delta": 0.1657,
+              "max_hit": 3
+            },
+            {
+              "chunk_index": 4,
+              "n": 19,
+              "from": "2026-11-17T21:00",
+              "to": "2026-11-26T21:00",
+              "mean_hits": 0.6842,
+              "delta": -0.0301,
+              "max_hit": 2
+            }
+          ],
+          "milestone_25_reached": true,
+          "milestone_50_reached": true,
+          "verdict": "NO_STATISTICALLY_SIGNIFICANT_EDGE_OVER_RANDOM"
+        },
+        "recency_weighted_v1:1.0": {
+          "evaluated_draws": 94,
+          "pending_draws": 0,
+          "unique_datasets": 47,
+          "unique_predictions": 28,
+          "date_range": [
+            "2026-10-10T13:00",
+            "2026-11-26T21:00"
+          ],
+          "mean_hits": 0.766,
+          "delta_vs_random": 0.0517,
+          "bootstrap_95_ci": [
+            -0.0866,
+            0.19
+          ],
+          "z_score": 0.682,
+          "mc_p_upper": 0.265,
+          "mc_p_two_sided": 0.5258,
+          "hit_distribution": {
+            "0": 36,
+            "1": 44,
+            "2": 14
+          },
+          "rate_2plus": 0.1489,
+          "rate_3plus": 0.0,
+          "max_hit": 2,
+          "best_draws": [
+            "2026-10-14T13:00",
+            "2026-10-14T21:00",
+            "2026-10-15T13:00",
+            "2026-10-23T13:00",
+            "2026-10-26T13:00"
+          ],
+          "rolling_25_chunks": [
+            {
+              "chunk_index": 1,
+              "n": 25,
+              "from": "2026-10-10T13:00",
+              "to": "2026-10-23T13:00",
+              "mean_hits": 0.72,
+              "delta": 0.0057,
+              "max_hit": 2
+            },
+            {
+              "chunk_index": 2,
+              "n": 25,
+              "from": "2026-10-23T21:00",
+              "to": "2026-11-04T21:00",
+              "mean_hits": 1.0,
+              "delta": 0.2857,
+              "max_hit": 2
+            },
+            {
+              "chunk_index": 3,
+              "n": 25,
+              "from": "2026-11-05T13:00",
+              "to": "2026-11-17T13:00",
+              "mean_hits": 0.76,
+              "delta": 0.0457,
+              "max_hit": 2
+            },
+            {
+              "chunk_index": 4,
+              "n": 19,
+              "from": "2026-11-17T21:00",
+              "to": "2026-11-26T21:00",
+              "mean_hits": 0.5263,
+              "delta": -0.188,
+              "max_hit": 2
+            }
+          ],
+          "milestone_25_reached": true,
+          "milestone_50_reached": true,
+          "verdict": "NO_STATISTICALLY_SIGNIFICANT_EDGE_OVER_RANDOM"
+        }
+      }
+    },
+    "power_655": {
+      "game_name": "Power 6/55",
+      "theoretical": {
+        "mean_hits": 0.654545,
+        "std_hits": 0.727424,
+        "p_ge_2": 0.122959,
+        "p_ge_3": 0.013329
+      },
+      "models": {
+        "frequency_shrinkage_v1:1.0": {
+          "evaluated_draws": 21,
+          "pending_draws": 0,
+          "unique_datasets": 21,
+          "unique_predictions": 2,
+          "date_range": [
+            "2026-10-10T18:00",
+            "2026-11-26T18:00"
+          ],
+          "mean_hits": 0.5714,
+          "delta_vs_random": -0.0831,
+          "bootstrap_95_ci": [
+            -0.3212,
+            0.155
+          ],
+          "z_score": -0.524,
+          "mc_p_upper": 0.7422,
+          "mc_p_two_sided": 0.6553,
+          "hit_distribution": {
+            "0": 10,
+            "1": 10,
+            "2": 1
+          },
+          "rate_2plus": 0.0476,
+          "rate_3plus": 0.0,
+          "max_hit": 2,
+          "best_draws": [
+            "2026-11-05T18:00"
+          ],
+          "rolling_25_chunks": [
+            {
+              "chunk_index": 1,
+              "n": 21,
+              "from": "2026-10-10T18:00",
+              "to": "2026-11-26T18:00",
+              "mean_hits": 0.5714,
+              "delta": -0.0831,
+              "max_hit": 2
+            }
+          ],
+          "milestone_25_reached": false,
+          "milestone_50_reached": false,
+          "verdict": "BELOW_MILESTONE_25_INSUFFICIENT_SAMPLE"
+        },
+        "recency_weighted_v1:1.0": {
+          "evaluated_draws": 21,
+          "pending_draws": 0,
+          "unique_datasets": 21,
+          "unique_predictions": 17,
+          "date_range": [
+            "2026-10-10T18:00",
+            "2026-11-26T18:00"
+          ],
+          "mean_hits": 0.3333,
+          "delta_vs_random": -0.3212,
+          "bootstrap_95_ci": [
+            -0.5117,
+            -0.1307
+          ],
+          "z_score": -2.024,
+          "mc_p_upper": 0.9907,
+          "mc_p_two_sided": 0.0473,
+          "hit_distribution": {
+            "0": 14,
+            "1": 7
+          },
+          "rate_2plus": 0.0,
+          "rate_3plus": 0.0,
+          "max_hit": 1,
+          "best_draws": [
+            "2026-10-15T18:00",
+            "2026-10-17T18:00",
+            "2026-10-24T18:00",
+            "2026-10-27T18:00",
+            "2026-10-31T18:00"
+          ],
+          "rolling_25_chunks": [
+            {
+              "chunk_index": 1,
+              "n": 21,
+              "from": "2026-10-10T18:00",
+              "to": "2026-11-26T18:00",
+              "mean_hits": 0.3333,
+              "delta": -0.3212,
+              "max_hit": 1
+            }
+          ],
+          "milestone_25_reached": false,
+          "milestone_50_reached": false,
+          "verdict": "BELOW_MILESTONE_25_INSUFFICIENT_SAMPLE"
+        }
+      }
+    },
+    "power_645": {
+      "game_name": "Mega 6/45",
+      "theoretical": {
+        "mean_hits": 0.8,
+        "std_hits": 0.783929,
+        "p_ge_2": 0.175308,
+        "p_ge_3": 0.023834
+      },
+      "models": {
+        "frequency_shrinkage_v1:1.0": {
+          "evaluated_draws": 19,
+          "pending_draws": 0,
+          "unique_datasets": 19,
+          "unique_predictions": 2,
+          "date_range": [
+            "2026-10-11T18:00",
+            "2026-11-25T18:00"
+          ],
+          "mean_hits": 1.0,
+          "delta_vs_random": 0.2,
+          "bootstrap_95_ci": [
+            -0.2211,
+            0.6211
+          ],
+          "z_score": 1.112,
+          "mc_p_upper": 0.1643,
+          "mc_p_two_sided": 0.3013,
+          "hit_distribution": {
+            "0": 7,
+            "1": 7,
+            "2": 3,
+            "3": 2
+          },
+          "rate_2plus": 0.2632,
+          "rate_3plus": 0.1053,
+          "max_hit": 3,
+          "best_draws": [
+            "2026-10-21T18:00",
+            "2026-11-15T18:00"
+          ],
+          "rolling_25_chunks": [
+            {
+              "chunk_index": 1,
+              "n": 19,
+              "from": "2026-10-11T18:00",
+              "to": "2026-11-25T18:00",
+              "mean_hits": 1.0,
+              "delta": 0.2,
+              "max_hit": 3
+            }
+          ],
+          "milestone_25_reached": false,
+          "milestone_50_reached": false,
+          "verdict": "BELOW_MILESTONE_25_INSUFFICIENT_SAMPLE"
+        },
+        "recency_weighted_v1:1.0": {
+          "evaluated_draws": 19,
+          "pending_draws": 0,
+          "unique_datasets": 19,
+          "unique_predictions": 12,
+          "date_range": [
+            "2026-10-11T18:00",
+            "2026-11-25T18:00"
+          ],
+          "mean_hits": 0.4211,
+          "delta_vs_random": -0.3789,
+          "bootstrap_95_ci": [
+            -0.6421,
+            -0.1158
+          ],
+          "z_score": -2.107,
+          "mc_p_upper": 0.9925,
+          "mc_p_two_sided": 0.0373,
+          "hit_distribution": {
+            "0": 12,
+            "1": 6,
+            "2": 1
+          },
+          "rate_2plus": 0.0526,
+          "rate_3plus": 0.0,
+          "max_hit": 2,
+          "best_draws": [
+            "2026-11-15T18:00"
+          ],
+          "rolling_25_chunks": [
+            {
+              "chunk_index": 1,
+              "n": 19,
+              "from": "2026-10-11T18:00",
+              "to": "2026-11-25T18:00",
+              "mean_hits": 0.4211,
+              "delta": -0.3789,
+              "max_hit": 2
+            }
+          ],
+          "milestone_25_reached": false,
+          "milestone_50_reached": false,
+          "verdict": "BELOW_MILESTONE_25_INSUFFICIENT_SAMPLE"
+        }
+      }
+    }
+  }
+}

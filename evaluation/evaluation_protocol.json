@@ -1,0 +1,33 @@
+{
+  "protocol_version": "1.0-evidence-gate",
+  "created_at_utc": "2026-10-08T03:34:00Z",
+  "holdout_design": {
+    "train_ratio": 0.70,
+    "locked_holdout_ratio": 0.30,
+    "minimum_holdout_draws": 50,
+    "target_holdout_draws": 100,
+    "rule": "Holdout draws strictly evaluated out-of-sample once. No parameter tuning or model selection on holdout."
+  },
+  "metrics": {
+    "primary_metric": "mean_match_delta_vs_random",
+    "secondary_metrics": [
+      "median_hits",
+      "2plus_rate",
+      "3plus_rate",
+      "4plus_rate",
+      "max_hits"
+    ]
+  },
+  "statistical_method": "paired bootstrap",
+  "confidence": 0.95,
+  "bootstrap_resamples": 10000,
+  "empirical_random_simulations": 10000,
+  "minimum_test_draws": 50,
+  "decision_rules": {
+    "HISTORICAL_EDGE_CANDIDATE": "CI_low > 0",
+    "NO_DETECTED_EDGE": "CI_low <= 0 and CI_high >= 0",
+    "UNDERPERFORMS_RANDOM": "CI_high < 0",
+    "INSUFFICIENT_SAMPLE": "test_draws < 50"
+  },
+  "benchmark_disclaimer": "THIS BENCHMARK MEASURES NUMBER MATCHES, NOT EXPECTED MONETARY RETURN."
+}

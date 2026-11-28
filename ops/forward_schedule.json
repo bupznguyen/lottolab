@@ -1,0 +1,62 @@
+{
+  "version": 1,
+  "timezone": "Asia/Ho_Chi_Minh",
+  "utc_offset_hours": 7,
+  "description": "Official Vietlott draw schedules and operational forward-validation windows.",
+  "games": {
+    "power_645": {
+      "game_name": "Mega 6/45",
+      "vietlott_code": "645",
+      "slots": [
+        {
+          "slot_id": "evening",
+          "days_of_week": ["Wednesday", "Friday", "Sunday"],
+          "draw_time": "18:00:00",
+          "prelock_window_start": "17:00:00",
+          "prelock_window_end": "17:25:00",
+          "fetch_window_start": "18:35:00",
+          "fetch_window_end": "20:00:00"
+        }
+      ]
+    },
+    "power_655": {
+      "game_name": "Power 6/55",
+      "vietlott_code": "655",
+      "slots": [
+        {
+          "slot_id": "evening",
+          "days_of_week": ["Tuesday", "Thursday", "Saturday"],
+          "draw_time": "18:00:00",
+          "prelock_window_start": "17:00:00",
+          "prelock_window_end": "17:25:00",
+          "fetch_window_start": "18:35:00",
+          "fetch_window_end": "20:00:00"
+        }
+      ]
+    },
+    "power_535": {
+      "game_name": "Lotto 5/35",
+      "vietlott_code": "535",
+      "slots": [
+        {
+          "slot_id": "afternoon",
+          "days_of_week": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "draw_time": "13:00:00",
+          "prelock_window_start": "12:00:00",
+          "prelock_window_end": "12:25:00",
+          "fetch_window_start": "13:10:00",
+          "fetch_window_end": "14:30:00"
+        },
+        {
+          "slot_id": "night",
+          "days_of_week": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+          "draw_time": "21:00:00",
+          "prelock_window_start": "20:00:00",
+          "prelock_window_end": "20:25:00",
+          "fetch_window_start": "21:10:00",
+          "fetch_window_end": "22:30:00"
+        }
+      ]
+    }
+  }
+}
